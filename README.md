@@ -1,3 +1,7 @@
+<!-- cowlsly-labs-animated-banner -->
+<p align="center"><img src="https://raw.githubusercontent.com/Cowlsly-Labs/cowlsly-labs-public-repository-template/2a9259e60701f29ac5de0f76a48f8a133aa2ba2c/assets/branding/animations/cowlsly-labs-beach-trio.gif" width="540" alt="Cowlsly Labs: Marla, Ussylia and Sascha on the beach" /></p>
+<!-- /cowlsly-labs-animated-banner -->
+
 # Pixel UI Kit — Buffy × I-AM-Auth (Panels & Bars)
 
 Pixel-art game UI kit for dialog panels and progress bars, themed from investigation of **buffy.ai** (Freebuff AI assistant energy) and **I-AM-Auth.com** / useiami.com (I Am I Authentications trustless MFA / sovereign cyber UI).
